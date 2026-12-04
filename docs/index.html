@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4-35B-A3B · RTX 5090 Laptop 24GB — auto language</title>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<style>
+  :root { color-scheme: light; --fg:#1f2328; --muted:#57606a; --line:#d8dee4; --bg:#fff; --accent:#0969da; --chip:#f0f3f6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:15px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:10px 20px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header b { font-size:15px; }
+  .spacer { flex:1; }
+  button { border:1px solid var(--line); background:var(--chip); color:var(--fg); border-radius:6px; padding:5px 12px; cursor:pointer; font:inherit; }
+  button.active { border-color:var(--accent); color:var(--accent); font-weight:700; }
+  .banner { background:#ddf4ff; border-bottom:1px solid #b6e3ff; color:#0550ae; padding:8px 20px; font-size:13px; }
+  main { max-width:1000px; margin:0 auto; padding:24px 20px 80px; }
+  img { max-width:100%; border:1px solid var(--line); border-radius:8px; }
+  table { border-collapse:collapse; display:block; overflow-x:auto; }
+  th,td { border:1px solid var(--line); padding:7px 12px; text-align:left; }
+  th { background:var(--chip); }
+  code { background:var(--chip); padding:2px 5px; border-radius:4px; }
+  pre { background:var(--chip); padding:14px; border-radius:8px; overflow:auto; }
+  a { color:var(--accent); }
+  .loading { color:var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <b>Qwen4-35B-A3B · RTX 5090 Laptop 24GB</b>
+  <span class="spacer"></span>
+  <button id="zh">中文</button>
+  <button id="en">English</button>
+</header>
+<div class="banner" id="banner">Detecting browser language…</div>
+<main id="content" class="loading">Loading…</main>
+
+<script>
+(function () {
+  function pickLang() {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'zh' || q === 'en') return q;
+    var saved = localStorage.getItem('qwen4-lang');
+    if (saved === 'zh' || saved === 'en') return saved;
+    var langs = navigator.languages || [navigator.language || 'en'];
+    for (var i = 0; i < langs.length; i++) {
+      if (/^zh/i.test(langs[i])) return 'zh';
+    }
+    return 'en';
+  }
+  var lang = pickLang();
+  localStorage.setItem('qwen4-lang', lang);
+  document.getElementById('banner').textContent = lang === 'zh'
+    ? '已根据浏览器语言自动选择中文。可点击右上角按钮切换；GitHub 仓库内的 README.md 为静态双语首页。'
+    : 'Automatically selected English from your browser language. Use the buttons above to switch; the repo README.md is a static bilingual landing page.';
+  document.getElementById('zh').className = lang === 'zh' ? 'active' : '';
+  document.getElementById('en').className = lang === 'en' ? 'active' : '';
+  document.getElementById('zh').onclick = function () { location.search = '?lang=zh'; };
+  document.getElementById('en').onclick = function () { location.search = '?lang=en'; };
+
+  var url = lang === 'zh' ? '../README.zh-CN.md' : '../README.en.md';
+  fetch(url).then(function (r) {
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    return r.text();
+  }).then(function (md) {
+    md = md
+      .replace(/\]\(assets\//g, '](../assets/')
+      .replace(/\]\(docs\//g, '](')
+      .replace(/\]\((README|benchmarks|scripts|tools)\//g, '](../$1/')
+      .replace(/\]\((README[^)]*\.md)\)/g, '](../$1)');
+    var el = document.getElementById('content');
+    el.className = '';
+    if (window.marked) {
+      el.innerHTML = marked.parse(md);
+    } else {
+      el.textContent = md;
+    }
+  }).catch(function (e) {
+    document.getElementById('content').textContent = 'Failed to load README: ' + e.message;
+  });
+})();
+</script>
+</body>
+</html>
