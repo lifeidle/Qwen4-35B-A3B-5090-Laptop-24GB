@@ -7,6 +7,7 @@ from pathlib import Path
 
 OUT = Path(__file__).resolve().parents[1] / "assets" / "charts"
 OUT.mkdir(parents=True, exist_ok=True)
+CURRENT_DIR = OUT
 
 TEXT = "#1f2328"
 MUTED = "#57606a"
@@ -18,6 +19,29 @@ RED = "#cf222e"
 ORANGE = "#bf8700"
 PURPLE = "#8250df"
 GREY = "#8c959f"
+CHIP = "#f0f3f6"
+HEADROOM = "#daf0e2"
+CALLOUT = "#eaf6ee"
+WARN = "#fff4e6"
+ONCOLOR = "#ffffff"
+
+
+def set_theme(dark=False):
+    """Switch module-level colors between GitHub light and dark palettes."""
+    global TEXT, MUTED, GRID, BG, BLUE, GREEN, RED, ORANGE, PURPLE, GREY
+    global CHIP, HEADROOM, CALLOUT, WARN, ONCOLOR
+    if dark:
+        TEXT, MUTED, GRID, BG = "#e6edf3", "#8b949e", "#30363d", "#0d1117"
+        BLUE, GREEN, RED = "#58a6ff", "#3fb950", "#f85149"
+        ORANGE, PURPLE, GREY = "#d29922", "#bc8cff", "#6e7681"
+        CHIP, HEADROOM, CALLOUT, WARN = "#21262d", "#163827", "#12261a", "#302410"
+        ONCOLOR = "#ffffff"
+    else:
+        TEXT, MUTED, GRID, BG = "#1f2328", "#57606a", "#d8dee4", "#ffffff"
+        BLUE, GREEN, RED = "#0969da", "#1a7f37", "#cf222e"
+        ORANGE, PURPLE, GREY = "#bf8700", "#8250df", "#8c959f"
+        CHIP, HEADROOM, CALLOUT, WARN = "#f0f3f6", "#daf0e2", "#eaf6ee", "#fff4e6"
+        ONCOLOR = "#ffffff"
 
 
 def esc(s):
@@ -50,8 +74,9 @@ def line(x1, y1, x2, y2, color=GRID, sw=1, dash=None):
 
 
 def save(name, parts):
-    (OUT / name).write_text("\n".join(parts) + "\n</svg>\n", encoding="utf-8")
-    print("wrote", name)
+    CURRENT_DIR.mkdir(parents=True, exist_ok=True)
+    (CURRENT_DIR / name).write_text("\n".join(parts) + "\n</svg>\n", encoding="utf-8")
+    print("wrote", CURRENT_DIR.name + "/" + name)
 
 
 # 1. Prefill scaling ---------------------------------------------------------
@@ -93,7 +118,7 @@ def decode_chart():
     for i, (label, v, color) in enumerate(rows):
         y = top + i * rowh
         p.append(txt(x0 - 14, y + 20, label, 13, TEXT, "end"))
-        p.append(rect(x0, y, 470, 26, "#f0f3f6", 5))
+        p.append(rect(x0, y, 470, 26, CHIP, 5))
         p.append(rect(x0, y, 470 * v / 170, 26, color, 5))
         p.append(txt(x0 + 470 * v / 170 + 10, y + 19, f"{v:.1f} tok/s", 13, color, "start", "700"))
     for v in (0, 50, 100, 150):
@@ -149,7 +174,7 @@ def mtp_chart():
         p.append(rect(x, y0 - bh, 150, bh, color, 6))
         p.append(txt(x + 75, y0 - bh - 12, f"{v:.1f} tok/s", 16, color, "middle", "700"))
         p.append(txt(x + 75, y0 + 26, label, 13, TEXT, "middle"))
-    p.append(rect(560, 112, 210, 52, "#eaf6ee", 8, GREEN, 1))
+    p.append(rect(560, 112, 210, 52, CALLOUT, 8, GREEN, 1))
     p.append(txt(665, 134, "+22.5% faster", 17, GREEN, "middle", "700"))
     p.append(txt(665, 154, "draft accepted 193/204 (95%)", 11, GREEN, "middle"))
     p.append(txt(x0, 350, "With --spec-type none, llama.cpp ignores the packed blk.40 MTP layer (expected warnings).", 12, MUTED))
@@ -173,7 +198,7 @@ def quant_chart():
     for i, (name, acc, vram, color) in enumerate(rows):
         y = top + i * rowh
         p.append(txt(x0 - 14, y + 20, name, 13, color if color == GREEN else TEXT, "end", "700" if color == GREEN else "400"))
-        p.append(rect(x0, y, 420, 24, "#f0f3f6", 5))
+        p.append(rect(x0, y, 420, 24, CHIP, 5))
         p.append(rect(x0, y, 420 * (acc - 88) / 8, 24, color, 5))
         p.append(txt(x0 + 420 * (acc - 88) / 8 + 10, y + 18, f"{acc}%", 12, color, "start", "700"))
         p.append(txt(790, y + 18, f"{vram} GB", 12, MUTED, "end"))
@@ -216,13 +241,13 @@ def vram_chart():
     x0, y, barw = 80, 120, 700
     used = 20960
     total = 24463
-    p.append(rect(x0, y, barw, 64, "#f0f3f6", 8))
+    p.append(rect(x0, y, barw, 64, CHIP, 8))
     p.append(rect(x0, y, barw * used / total, 64, BLUE, 8))
-    p.append(rect(x0 + barw * used / total, y, barw * (total - used) / total, 64, "#daf0e2", 8))
-    p.append(txt(x0 + barw * used / 2 / total, y + 39, "20,960 MiB used (85.7%)", 15, "#ffffff", "middle", "700"))
+    p.append(rect(x0 + barw * used / total, y, barw * (total - used) / total, 64, HEADROOM, 8))
+    p.append(txt(x0 + barw * used / 2 / total, y + 39, "20,960 MiB used (85.7%)", 15, ONCOLOR, "middle", "700"))
     p.append(txt(x0 + barw * (used + total) / 2 / total, y + 39, "3,503 MiB", 12, GREEN, "middle", "700"))
     p.append(txt(x0, y + 100, "Model weights + MTP + Q8 KV cache + compute buffers", 12, MUTED))
-    p.append(rect(x0, 235, 420, 42, "#fff4e6", 8, ORANGE, 1))
+    p.append(rect(x0, 235, 420, 42, WARN, 8, ORANGE, 1))
     p.append(txt(x0 + 14, 262, "PLE / engram table kept in host RAM: ~11.5 GB", 13, ORANGE))
     p.append(txt(x0, 307, "63.4 GiB system RAM available; no SSD read sits on the hot path after warm-up.", 12, MUTED))
     save("vram-budget.svg", p)
@@ -238,10 +263,10 @@ def engine_chart():
         (590, "llama.cpp b12973", "WORKS — chosen", "qwen4exp + MTP + OpenAI API", GREEN),
     ]
     for x, name, status, detail, color in cards:
-        p.append(rect(x, 80, 250, 220, "#ffffff", 10, color, 2))
+        p.append(rect(x, 80, 250, 220, BG, 10, color, 2))
         p.append(rect(x, 80, 250, 42, color, 10))
         p.append(rect(x, 108, 250, 14, color, 0))
-        p.append(txt(x + 125, 108, name, 15, "#ffffff", "middle", "700"))
+        p.append(txt(x + 125, 108, name, 15, ONCOLOR, "middle", "700"))
         p.append(txt(x + 125, 152, status, 13, color, "middle", "700"))
         for k, chunk in enumerate([detail[i:i + 30] for i in range(0, len(detail), 30)]):
             p.append(txt(x + 125, 188 + k * 22, chunk, 12, MUTED, "middle"))
@@ -249,7 +274,7 @@ def engine_chart():
     save("engine-decision.svg", p)
 
 
-if __name__ == "__main__":
+def generate_all():
     prefill_chart()
     decode_chart()
     concurrency_chart()
@@ -258,3 +283,12 @@ if __name__ == "__main__":
     public_comparison_chart()
     vram_chart()
     engine_chart()
+
+
+if __name__ == "__main__":
+    set_theme(False)
+    CURRENT_DIR = OUT
+    generate_all()
+    set_theme(True)
+    CURRENT_DIR = OUT / "dark"
+    generate_all()
