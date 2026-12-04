@@ -34,38 +34,62 @@
 **提示词越长，处理速度稳定在 3.4k–4.0k tok/s。**  
 **Prefill stays at 3.4k–4.0k tok/s from 2K to 30K tokens.**
 
-![Prefill scaling](assets/charts/prefill-by-length.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/prefill-by-length.svg">
+  <img src="assets/charts/prefill-by-length.svg" alt="Prefill scaling">
+</picture>
 
 **解码速度：代码/推理任务 133–157 tok/s，短句因输出太短而偏低。**  
 **Decode: 133–157 tok/s on code/reasoning; short chat is lower because it emits very few tokens.**
 
-![Decode by scenario](assets/charts/decode-by-scenario.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/decode-by-scenario.svg">
+  <img src="assets/charts/decode-by-scenario.svg" alt="Decode by scenario">
+</picture>
 
 **量化选择：UD-IQ4_XS 在 20.5GB 权重下拿到 95.2% 精度，接近 BF16 的 95.3%。**  
 **Quant choice: UD-IQ4_XS hits 95.2% at 20.5GB of weights, nearly BF16's 95.3%.**
 
-![Quant accuracy vs VRAM](assets/charts/quant-accuracy-vram.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/quant-accuracy-vram.svg">
+  <img src="assets/charts/quant-accuracy-vram.svg" alt="Quant accuracy vs VRAM">
+</picture>
 
 **与公开数据对比（硬件和测量方法不同，仅供参考）。**  
 **Comparison with public numbers (different hardware/methods — indicative only).**
 
-![Public benchmark comparison](assets/charts/public-benchmark-comparison.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/public-benchmark-comparison.svg">
+  <img src="assets/charts/public-benchmark-comparison.svg" alt="Public benchmark comparison">
+</picture>
 
 **MTP 推测解码带来 +22.5% 提升。** **MTP speculative decoding: +22.5%.**
 
-![MTP on/off](assets/charts/mtp-on-off.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/mtp-on-off.svg">
+  <img src="assets/charts/mtp-on-off.svg" alt="MTP on/off">
+</picture>
 
 **并发提升总吞吐，但单请求变慢。** **Batching raises aggregate throughput but slows each request.**
 
-![Concurrency](assets/charts/concurrency.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/concurrency.svg">
+  <img src="assets/charts/concurrency.svg" alt="Concurrency">
+</picture>
 
 **显存分配。** **VRAM budget.**
 
-![VRAM budget](assets/charts/vram-budget.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/vram-budget.svg">
+  <img src="assets/charts/vram-budget.svg" alt="VRAM budget">
+</picture>
 
 **引擎选型。** **Engine selection.**
 
-![Engine decision](assets/charts/engine-decision.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/engine-decision.svg">
+  <img src="assets/charts/engine-decision.svg" alt="Engine decision">
+</picture>
 
 ---
 
@@ -84,7 +108,21 @@
 - [量化选型细节](docs/quantization.md) / [Quantization details](docs/quantization.md)
 - [引擎选型细节](docs/engine-selection.md) / [Engine selection details](docs/engine-selection.md)
 - [基准方法与原始数据](docs/benchmarks.md) / [Benchmark methodology](docs/benchmarks.md)
+- [常见问题 FAQ（中英双语）](docs/faq.md)
 - [一键启动脚本](scripts/start-qwen4-24g.bat) · [测试脚本](benchmarks/run_bench.py) · [原始数据](benchmarks/results.json)
+
+## 搜索关键词 / Search phrases
+
+方便通过 GitHub 搜索或搜索引擎找到本仓库的常见查询：
+
+- `Qwen4-35B-A3B 24GB 显存 本地部署`
+- `Qwen4 UD-IQ4_XS llama.cpp 速度 测试`
+- `Qwen4-35B-A3B GGUF RTX 5090 tokens per second`
+- `Qwen4 UD-IQ4_XS vs UD-Q4_K_XL 精度 对比`
+- `Qwen4 engram PLE 显存优化`
+- `llama-server draft-mtp speculative decoding benchmark`
+- `Qwen4 OpenAI API 本地部署`
+- `24GB VRAM local LLM Qwen4 benchmark`
 
 ## 复现 / Reproduce
 
