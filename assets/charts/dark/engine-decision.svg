@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="360" viewBox="0 0 860 360" role="img" aria-label="Engine selection — what was tested on this machine"><rect width="860" height="360" fill="#0d1117"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#e6edf3">Engine selection — what was tested on this machine</text>
+<rect x="40" y="80" width="250" height="220" rx="10" fill="#0d1117" stroke="#f85149" stroke-width="2"/>
+<rect x="40" y="80" width="250" height="42" rx="10" fill="#f85149"/>
+<rect x="40" y="108" width="250" height="14" rx="0" fill="#f85149"/>
+<text x="165" y="108" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Strata 0.1.55</text>
+<text x="165" y="152" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#f85149" text-anchor="middle">pack built, engine rejected</text>
+<text x="165" y="188" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">expert geometry is not whole b</text>
+<text x="165" y="210" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">locks</text>
+<rect x="315" y="80" width="250" height="220" rx="10" fill="#0d1117" stroke="#d29922" stroke-width="2"/>
+<rect x="315" y="80" width="250" height="42" rx="10" fill="#d29922"/>
+<rect x="315" y="108" width="250" height="14" rx="0" fill="#d29922"/>
+<text x="440" y="108" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Basalt 0.3.3</text>
+<text x="440" y="152" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#d29922" text-anchor="middle">engine present, converter missing</text>
+<text x="440" y="188" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">no tools/convert/convert.py in</text>
+<text x="440" y="210" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle"> Win archive</text>
+<rect x="590" y="80" width="250" height="220" rx="10" fill="#0d1117" stroke="#3fb950" stroke-width="2"/>
+<rect x="590" y="80" width="250" height="42" rx="10" fill="#3fb950"/>
+<rect x="590" y="108" width="250" height="14" rx="0" fill="#3fb950"/>
+<text x="715" y="108" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">llama.cpp b12973</text>
+<text x="715" y="152" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#3fb950" text-anchor="middle">WORKS — chosen</text>
+<text x="715" y="188" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="middle">qwen4exp + MTP + OpenAI API</text>
+<text x="40" y="335" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#8b949e" text-anchor="start">Bundled llama.cpp b10840 (2026-09) is too old: Qwen4 landed in PR #33626 on 2026-12-03.</text>
+</svg>
