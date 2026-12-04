@@ -59,16 +59,11 @@
   document.getElementById('zh').onclick = function () { location.search = '?lang=zh'; };
   document.getElementById('en').onclick = function () { location.search = '?lang=en'; };
 
-  var url = lang === 'zh' ? '../README.zh-CN.md' : '../README.en.md';
+  var url = lang === 'zh' ? 'README.zh-CN.md' : 'README.en.md';
   fetch(url).then(function (r) {
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.text();
   }).then(function (md) {
-    md = md
-      .replace(/\]\(assets\//g, '](../assets/')
-      .replace(/\]\(docs\//g, '](')
-      .replace(/\]\((README|benchmarks|scripts|tools)\//g, '](../$1/')
-      .replace(/\]\((README[^)]*\.md)\)/g, '](../$1)');
     var el = document.getElementById('content');
     el.className = '';
     if (window.marked) {
