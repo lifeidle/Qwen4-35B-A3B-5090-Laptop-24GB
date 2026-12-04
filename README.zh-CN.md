@@ -21,21 +21,45 @@
 
 ## 图表
 
-![提示词长度与处理速度](assets/charts/prefill-by-length.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/prefill-by-length.svg">
+  <img src="assets/charts/prefill-by-length.svg" alt="提示词长度与处理速度">
+</picture>
 
-![各场景解码速度](assets/charts/decode-by-scenario.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/decode-by-scenario.svg">
+  <img src="assets/charts/decode-by-scenario.svg" alt="各场景解码速度">
+</picture>
 
-![量化精度与显存对比](assets/charts/quant-accuracy-vram.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/quant-accuracy-vram.svg">
+  <img src="assets/charts/quant-accuracy-vram.svg" alt="量化精度与显存对比">
+</picture>
 
-![与公开数据对比](assets/charts/public-benchmark-comparison.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/public-benchmark-comparison.svg">
+  <img src="assets/charts/public-benchmark-comparison.svg" alt="与公开数据对比">
+</picture>
 
-![MTP 开关对比](assets/charts/mtp-on-off.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/mtp-on-off.svg">
+  <img src="assets/charts/mtp-on-off.svg" alt="MTP 开关对比">
+</picture>
 
-![并发吞吐](assets/charts/concurrency.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/concurrency.svg">
+  <img src="assets/charts/concurrency.svg" alt="并发吞吐">
+</picture>
 
-![显存预算](assets/charts/vram-budget.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/vram-budget.svg">
+  <img src="assets/charts/vram-budget.svg" alt="显存预算">
+</picture>
 
-![引擎选型](assets/charts/engine-decision.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/engine-decision.svg">
+  <img src="assets/charts/engine-decision.svg" alt="引擎选型">
+</picture>
 
 ---
 
@@ -185,7 +209,8 @@ README.en.md                 英文完整版
 docs/quantization.md         量化选型细节
 docs/engine-selection.md     引擎选型与失败日志
 docs/benchmarks.md           测试方法与原始数据
-assets/charts/*.svg          8 张对比图表
+docs/faq.md                  常见问题（中英双语）
+assets/charts/*.svg          8 张对比图表（明/暗双主题）
 tools/generate_charts.py     图表生成脚本
 benchmarks/run_bench.py      可复现测试脚本
 benchmarks/results.json      原始结果
@@ -197,3 +222,13 @@ scripts/start-qwen4-24g.bat  一键启动
 - 模型：[Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)（Apache-2.0）、[unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
 - 运行时：[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) b12973
 - 官方文档：[Unsloth — Qwen4 35B-A3B: How to Run Locally](https://unsloth.ai/docs/models/qwen4)
+
+## 10. 搜索关键词
+
+- `Qwen4-35B-A3B 24GB 显存 本地部署`
+- `Qwen4 UD-IQ4_XS llama.cpp 速度测试`
+- `Qwen4 GGUF RTX 5090 tokens per second`
+- `UD-IQ4_XS vs UD-Q4_K_XL 精度对比`
+- `Qwen4 engram PLE 显存优化`
+- `llama-server draft-mtp speculative decoding benchmark`
+- `Qwen4 OpenAI API 本地部署`
