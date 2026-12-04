@@ -21,21 +21,45 @@
 
 ## Charts
 
-![Prefill scaling](assets/charts/prefill-by-length.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/prefill-by-length.svg">
+  <img src="assets/charts/prefill-by-length.svg" alt="Prefill scaling">
+</picture>
 
-![Decode by scenario](assets/charts/decode-by-scenario.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/decode-by-scenario.svg">
+  <img src="assets/charts/decode-by-scenario.svg" alt="Decode by scenario">
+</picture>
 
-![Quant accuracy vs VRAM](assets/charts/quant-accuracy-vram.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/quant-accuracy-vram.svg">
+  <img src="assets/charts/quant-accuracy-vram.svg" alt="Quant accuracy vs VRAM">
+</picture>
 
-![Public benchmark comparison](assets/charts/public-benchmark-comparison.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/public-benchmark-comparison.svg">
+  <img src="assets/charts/public-benchmark-comparison.svg" alt="Public benchmark comparison">
+</picture>
 
-![MTP on/off](assets/charts/mtp-on-off.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/mtp-on-off.svg">
+  <img src="assets/charts/mtp-on-off.svg" alt="MTP on/off">
+</picture>
 
-![Concurrency](assets/charts/concurrency.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/concurrency.svg">
+  <img src="assets/charts/concurrency.svg" alt="Concurrency">
+</picture>
 
-![VRAM budget](assets/charts/vram-budget.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/vram-budget.svg">
+  <img src="assets/charts/vram-budget.svg" alt="VRAM budget">
+</picture>
 
-![Engine decision](assets/charts/engine-decision.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/engine-decision.svg">
+  <img src="assets/charts/engine-decision.svg" alt="Engine decision">
+</picture>
 
 ---
 
@@ -183,7 +207,8 @@ README.en.md                 this file
 docs/quantization.md         why this quant
 docs/engine-selection.md     engine trials and exact errors
 docs/benchmarks.md           methodology and raw data
-assets/charts/*.svg          8 comparison charts
+docs/faq.md                  FAQ (bilingual)
+assets/charts/*.svg          8 comparison charts (light/dark themes)
 tools/generate_charts.py     chart generator
 benchmarks/run_bench.py      reproducible benchmark script
 benchmarks/results.json      raw measurements
@@ -195,3 +220,13 @@ scripts/start-qwen4-24g.bat  one-click launcher
 - Model: [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) (Apache-2.0), [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF)
 - Runtime: [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) b12973
 - Official guide: [Unsloth — Qwen4 35B-A3B: How to Run Locally](https://unsloth.ai/docs/models/qwen4)
+
+## 10. Search phrases
+
+- `Qwen4-35B-A3B 24GB VRAM local deployment`
+- `Qwen4 UD-IQ4_XS llama.cpp benchmark`
+- `Qwen4 GGUF RTX 5090 tokens per second`
+- `UD-IQ4_XS vs UD-Q4_K_XL accuracy`
+- `Qwen4 engram PLE VRAM optimization`
+- `llama-server draft-mtp speculative decoding benchmark`
+- `Qwen4 OpenAI-compatible API local`
