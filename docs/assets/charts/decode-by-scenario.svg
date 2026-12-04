@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="420" viewBox="0 0 860 420" role="img" aria-label="Decode speed by scenario — MTP enabled (draft depth 1)"><rect width="860" height="420" fill="#ffffff"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#1f2328">Decode speed by scenario — MTP enabled (draft depth 1)</text>
+<text x="286" y="102" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">Short chat (warm, 31 tok)</text>
+<rect x="300" y="82" width="470" height="26" rx="5" fill="#f0f3f6"/>
+<rect x="300" y="82" width="232.78823529411764" height="26" rx="5" fill="#8c959f"/>
+<text x="542.7882352941176" y="101" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#8c959f" text-anchor="start">84.2 tok/s</text>
+<text x="286" y="160" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">Code / reasoning off</text>
+<rect x="300" y="140" width="470" height="26" rx="5" fill="#f0f3f6"/>
+<rect x="300" y="140" width="368.81176470588235" height="26" rx="5" fill="#0969da"/>
+<text x="678.8117647058823" y="159" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#0969da" text-anchor="start">133.4 tok/s</text>
+<text x="286" y="218" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">Code / reasoning low</text>
+<rect x="300" y="198" width="470" height="26" rx="5" fill="#f0f3f6"/>
+<rect x="300" y="198" width="410.83529411764704" height="26" rx="5" fill="#0969da"/>
+<text x="720.835294117647" y="217" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#0969da" text-anchor="start">148.6 tok/s</text>
+<text x="286" y="276" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">Code / reasoning high</text>
+<rect x="300" y="256" width="470" height="26" rx="5" fill="#f0f3f6"/>
+<rect x="300" y="256" width="434.88823529411764" height="26" rx="5" fill="#1a7f37"/>
+<text x="744.8882352941176" y="275" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#1a7f37" text-anchor="start">157.3 tok/s</text>
+<text x="286" y="334" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="end">Code / MTP off (reference)</text>
+<rect x="300" y="314" width="470" height="26" rx="5" fill="#f0f3f6"/>
+<rect x="300" y="314" width="335.3588235294118" height="26" rx="5" fill="#bf8700"/>
+<text x="645.3588235294118" y="333" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#bf8700" text-anchor="start">121.3 tok/s</text>
+<line x1="300.0" y1="74" x2="300.0" y2="360" stroke="#d8dee4" stroke-width="1"/>
+<text x="300.0" y="380" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="middle">0</text>
+<line x1="438.2352941176471" y1="74" x2="438.2352941176471" y2="360" stroke="#d8dee4" stroke-width="1"/>
+<text x="438.2352941176471" y="380" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="middle">50</text>
+<line x1="576.4705882352941" y1="74" x2="576.4705882352941" y2="360" stroke="#d8dee4" stroke-width="1"/>
+<text x="576.4705882352941" y="380" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="middle">100</text>
+<line x1="714.7058823529412" y1="74" x2="714.7058823529412" y2="360" stroke="#d8dee4" stroke-width="1"/>
+<text x="714.7058823529412" y="380" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="middle">150</text>
+<text x="535" y="402" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="middle">tokens per second</text>
+</svg>
