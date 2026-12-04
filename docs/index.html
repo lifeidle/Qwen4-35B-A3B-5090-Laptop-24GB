@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Qwen4-35B-A3B · RTX 5090 Laptop 24GB — auto language</title>
+<meta name="description" content="Qwen4-35B-A3B UD-IQ4_XS GGUF on RTX 5090 Laptop 24GB: llama.cpp b12973 benchmarks, 3.4-4.0k tok/s prefill, 157 tok/s decode, MTP speculative decoding, engram offload, OpenAI-compatible API.">
+<meta name="keywords" content="Qwen4, Qwen4-35B-A3B, UD-IQ4_XS, GGUF, llama.cpp, RTX 5090, 24GB VRAM, local LLM, benchmark, tokens per second, MTP, engram, quantization, Chinese">
+<meta property="og:title" content="Qwen4-35B-A3B on RTX 5090 Laptop 24GB — local benchmark">
+<meta property="og:description" content="UD-IQ4_XS GGUF + llama.cpp b12973: 20.96 GiB VRAM, 3.4-4.0k tok/s prefill, up to 157 tok/s decode, MTP +22.5%.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lifeidle.github.io/Qwen4-35B-A3B-5090-Laptop-24GB/">
 <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
 <style>
   :root { color-scheme: light; --fg:#1f2328; --muted:#57606a; --line:#d8dee4; --bg:#fff; --accent:#0969da; --chip:#f0f3f6; }
@@ -64,6 +70,9 @@
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return r.text();
   }).then(function (md) {
+    md = md.replace(/!\[([^\]]*)\]\((assets\/charts\/([^)]+\.svg))\)/g, function (m, alt, path, name) {
+      return '<picture><source media="(prefers-color-scheme: dark)" srcset="assets/charts/dark/' + name + '"><img src="' + path + '" alt="' + alt + '"></picture>';
+    });
     var el = document.getElementById('content');
     el.className = '';
     if (window.marked) {
