@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-label="MTP speculative decoding — same code task, reasoning_effort=low"><rect width="860" height="380" fill="#ffffff"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#1f2328">MTP speculative decoding — same code task, reasoning_effort=low</text>
+<line x1="180" y1="290.0" x2="780" y2="290.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="168" y="294.0" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">0</text>
+<line x1="180" y1="228.23529411764707" x2="780" y2="228.23529411764707" stroke="#d8dee4" stroke-width="1"/>
+<text x="168" y="232.23529411764707" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">50</text>
+<line x1="180" y1="166.47058823529412" x2="780" y2="166.47058823529412" stroke="#d8dee4" stroke-width="1"/>
+<text x="168" y="170.47058823529412" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">100</text>
+<line x1="180" y1="104.70588235294119" x2="780" y2="104.70588235294119" stroke="#d8dee4" stroke-width="1"/>
+<text x="168" y="108.70588235294119" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#57606a" text-anchor="end">150</text>
+<rect x="280" y="106.43529411764709" width="150" height="183.5647058823529" rx="6" fill="#1a7f37"/>
+<text x="355" y="94.43529411764709" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#1a7f37" text-anchor="middle">148.6 tok/s</text>
+<text x="355" y="316" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">MTP on (depth 1)</text>
+<rect x="580" y="140.15882352941176" width="150" height="149.84117647058824" rx="6" fill="#bf8700"/>
+<text x="655" y="128.15882352941176" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700" fill="#bf8700" text-anchor="middle">121.3 tok/s</text>
+<text x="655" y="316" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#1f2328" text-anchor="middle">MTP off</text>
+<rect x="560" y="112" width="210" height="52" rx="8" fill="#eaf6ee" stroke="#1a7f37" stroke-width="1"/>
+<text x="665" y="134" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="17" font-weight="700" fill="#1a7f37" text-anchor="middle">+22.5% faster</text>
+<text x="665" y="154" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="11" font-weight="400" fill="#1a7f37" text-anchor="middle">draft accepted 193/204 (95%)</text>
+<text x="180" y="350" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="start">With --spec-type none, llama.cpp ignores the packed blk.40 MTP layer (expected warnings).</text>
+</svg>
