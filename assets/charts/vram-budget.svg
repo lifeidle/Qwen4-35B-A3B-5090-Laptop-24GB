@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="VRAM budget on RTX 5090 Laptop (24,463 MiB)"><rect width="860" height="330" fill="#ffffff"/><text x="24" y="34" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="19" font-weight="700" fill="#1f2328">VRAM budget on RTX 5090 Laptop (24,463 MiB)</text>
+<rect x="80" y="120" width="700" height="64" rx="8" fill="#f0f3f6"/>
+<rect x="80" y="120" width="599.7629072476801" height="64" rx="8" fill="#0969da"/>
+<rect x="679.7629072476801" y="120" width="100.23709275231982" height="64" rx="8" fill="#daf0e2"/>
+<text x="379.88145362384006" y="159" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">20,960 MiB used (85.7%)</text>
+<text x="729.8814536238401" y="159" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="700" fill="#1a7f37" text-anchor="middle">3,503 MiB</text>
+<text x="80" y="220" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="start">Model weights + MTP + Q8 KV cache + compute buffers</text>
+<rect x="80" y="235" width="420" height="42" rx="8" fill="#fff4e6" stroke="#bf8700" stroke-width="1"/>
+<text x="94" y="262" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="13" font-weight="400" fill="#bf8700" text-anchor="start">PLE / engram table kept in host RAM: ~11.5 GB</text>
+<text x="80" y="307" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="12" font-weight="400" fill="#57606a" text-anchor="start">63.4 GiB system RAM available; no SSD read sits on the hot path after warm-up.</text>
+</svg>
